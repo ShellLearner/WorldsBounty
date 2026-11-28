@@ -4009,12 +4009,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-artifice.pw.toml"
-hash = "3b50ca514961afcdb687bfed9deacc2e1106466bff7169bcf4035cb4117d0725"
+hash = "6ff4185a448aca03180b29280abca28d5c0166965b99425c3ffe3de0766f5755"
 metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "a0824f111d3b08cd8a677bb95e0aa250c71fba7c66446598eff97a88e05dd1e9"
+hash = "86e36b019cbcbb6067ff47909d40e1be4e22ec0df6585ad512bf4c89b7844c63"
 metafile = true
 
 [[files]]
@@ -4174,7 +4174,7 @@ metafile = true
 
 [[files]]
 file = "mods/playerlocatorplus-neoforged.pw.toml"
-hash = "2ddca1d1577f9de6176170b2edabdc9ded651cf986304634e89014a85913978f"
+hash = "21231c02b33797ba22887a9c1fc7da03c752e7ba82fa400d282918e569943f7f"
 metafile = true
 
 [[files]]

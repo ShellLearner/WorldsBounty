@@ -1,6 +1,6 @@
 filename = 'player-locator-plus-neoforged-1.21.1-2.5.1.jar'
 name = 'PlayerLocatorPlus NeoForged'
-side = 'server'
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
