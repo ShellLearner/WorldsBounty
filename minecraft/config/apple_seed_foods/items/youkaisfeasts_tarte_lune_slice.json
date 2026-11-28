@@ -1,0 +1,12 @@
+{
+  "source_item": "youkaisfeasts:tarte_lune_slice",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.01,
+    "proteins": 0.0013,
+    "vegetables": 0.0025,
+    "grains": 0.0075
+  }
+}

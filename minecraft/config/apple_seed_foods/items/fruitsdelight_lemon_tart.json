@@ -1,0 +1,11 @@
+{
+  "source_item": "fruitsdelight:lemon_tart",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.01,
+    "grains": 0.03,
+    "fruits": 0.02
+  }
+}

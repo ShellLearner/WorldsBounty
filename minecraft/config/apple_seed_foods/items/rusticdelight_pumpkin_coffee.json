@@ -1,0 +1,11 @@
+{
+  "source_item": "rusticdelight:pumpkin_coffee",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "proteins": 0.015,
+    "vegetables": 0.005,
+    "fruits": 0.005
+  }
+}

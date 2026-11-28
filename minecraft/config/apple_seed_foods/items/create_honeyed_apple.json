@@ -1,0 +1,10 @@
+{
+  "source_item": "create:honeyed_apple",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "fruits": 0.02,
+    "sugars": 0.04
+  }
+}

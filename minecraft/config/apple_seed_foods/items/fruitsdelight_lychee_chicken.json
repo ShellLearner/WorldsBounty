@@ -1,0 +1,11 @@
+{
+  "source_item": "fruitsdelight:lychee_chicken",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "fruits": 0.0,
+    "grains": 0.03,
+    "vegetables": 0.01
+  }
+}

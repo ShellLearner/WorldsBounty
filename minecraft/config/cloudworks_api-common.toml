@@ -1,0 +1,5 @@
+#Log a warning for every recipe that has no matching template.
+#false (default): only log a summary count after recipe iteration.
+#true: log one warning per unmatched recipe.
+#是否为每条匹配不到模板的配方单独输出警告。默认只输出汇总统计。
+debug_recipe = false

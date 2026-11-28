@@ -1,0 +1,10 @@
+{
+  "source_item": "farmersdelight:sweet_berry_cookie",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "fruits": 0.0035,
+    "grains": 0.0035
+  }
+}

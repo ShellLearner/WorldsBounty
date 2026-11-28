@@ -1,0 +1,11 @@
+{
+  "source_item": "farmersdelight:onion_soup",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "grains": 0.025,
+    "proteins": 0.015,
+    "vegetables": 0.04
+  }
+}

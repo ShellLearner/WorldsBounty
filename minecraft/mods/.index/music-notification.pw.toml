@@ -1,0 +1,18 @@
+filename = 'musicnotification-neoforge-3.4.0+mc1.21.1.jar'
+name = 'Music Notification'
+side = 'server'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '[Neoforge] MusicNotification 3.4.0 for 1.21.1'
+
+[download]
+hash = '38b0b257ac124f35fad0797c08193419692c9be8'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9333301
+project-id = 817206

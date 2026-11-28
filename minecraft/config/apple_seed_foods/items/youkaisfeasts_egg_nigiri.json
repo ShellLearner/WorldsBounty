@@ -1,0 +1,10 @@
+{
+  "source_item": "youkaisfeasts:egg_nigiri",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.005,
+    "vegetables": 0.005
+  }
+}

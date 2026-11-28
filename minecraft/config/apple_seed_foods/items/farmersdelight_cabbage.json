@@ -1,0 +1,9 @@
+{
+  "source_item": "farmersdelight:cabbage",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": true,
+  "nutritions": {
+    "vegetables": 0.015
+  }
+}

@@ -1,0 +1,93 @@
+{
+	"stellarity:music/end/voide": {
+		"album": "Stellarity",
+		"author": "solunary",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.end.voide",
+		"title": "voide"
+	},
+	"stellarity:music/the": {
+		"album": "Minecraft:Dungeons",
+		"author": "Peter Hont",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.the",
+		"title": "The."
+	},
+	"stellarity:music/threshold": {
+		"album": "Stellarity",
+		"author": "Sigma_",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.threshold",
+		"title": "Threshold"
+	},
+	"stellarity:music/to_the_beggining": {
+		"album": "Minecraft:Dungeons",
+		"author": "Peter Hont",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.to_the_beggining",
+		"title": "To The Beggining"
+	},
+	"stellarity:music/boss/hiroai_shoots_a_strange_bird": {
+		"album": "Touhou ~ Concealed the Conclusion",
+		"author": "myon",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.boss.hiroai_shoots_a_strange_bird",
+		"title": "Hiroai Shoots a Strange Bird"
+	},
+	"stellarity:music/boss/kingdom_of_nothingness": {
+		"album": "Touhou 19",
+		"author": "Team Shanghai Alice",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.boss.kingdom_of_nothingness",
+		"title": "Kingdom of Nothingness"
+	},
+	"stellarity:music/boss/precipice_stereo": {
+		"album": "Stellarity",
+		"author": "Stellarity",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.boss.precipice_stereo",
+		"title": "Precipice Stereo"
+	},
+	"stellarity:music/end/eleven": {
+		"album": "Minecraft Volume Beta",
+		"author": "C418",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.end.eleven",
+		"title": "Eleven"
+	},
+	"stellarity:music/end/excuse": {
+		"album": "Minecraft: Volume Beta",
+		"author": "C418",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.end.excuse",
+		"title": "Excuse"
+	},
+	"stellarity:music/end/intro": {
+		"album": "Minecraft Volume Alpha",
+		"author": "C418",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.end.intro",
+		"title": "Intro"
+	},
+	"stellarity:music/end/ki": {
+		"album": "Minecraft Volume Alpha",
+		"author": "C418",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.end.ki",
+		"title": "Ki"
+	},
+	"stellarity:records/deviants_light_music_box": {
+		"album": "Touhou 19",
+		"author": "Team Shanghai Alice",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.deviants_light_music_box",
+		"title": "Deviant's Unobstructed Light"
+	},
+	"stellarity:records/fires_of_hokkai": {
+		"album": "Stellarity",
+		"author": "Stellarity",
+		"cover": "stellarity",
+		"customId": "musicnotification:mn.stellarity.music.fires_of_hokkai",
+		"title": "Fires of Hokkai"
+	}
+}

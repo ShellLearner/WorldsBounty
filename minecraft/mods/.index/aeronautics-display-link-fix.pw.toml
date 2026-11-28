@@ -1,0 +1,18 @@
+filename = 'aeronautics_display_link_fix-1.3-1.21.1.jar'
+name = 'Aeronautics Display Link Fix'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v1.3'
+
+[download]
+hash = '1a32cf5a2f803518f8766a9d2fdcbf5edab573f47e903dfea473b01c005c30317545f76d3ec312be80cee8cfbaa7d903fa1ec11005a986832a5157d7c0877bda'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Cgz0OfnH/versions/xDNjmgBl/aeronautics_display_link_fix-1.3-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'Cgz0OfnH'
+version = 'xDNjmgBl'

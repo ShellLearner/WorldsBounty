@@ -1,0 +1,13 @@
+# Don't change this! Version used to track needed updates.
+version = 1
+doAltitudeBasedSpawning = true
+passivePhantomsBeforeEnderDragon = false
+alwaysAggressiveInEnd = true
+spawnStartHeight = 180
+passiveSpawnStartHeight = 96
+spawnFrequencyBase = 16
+spawnFrequencyRandomOffsetBound = 16
+phantomsRepelledByItem = false
+repellentItems = [
+    "minecraft:phantom_membrane"
+]

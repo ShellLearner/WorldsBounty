@@ -1,0 +1,10 @@
+{
+  "source_item": "farmersdelight:kelp_roll",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "vegetables": 0.03,
+    "grains": 0.06
+  }
+}

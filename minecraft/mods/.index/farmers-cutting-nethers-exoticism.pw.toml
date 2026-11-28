@@ -1,0 +1,25 @@
+filename = 'farmers-cutting-nethers-exoticism-1.21.1-1.0.jar'
+name = "Farmer's Cutting: Nether's Exoticism"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-1.0+mod'
+
+[download]
+hash = '8bdfd73a6c9a6598fe399cbfb9ef79f1c2cb7faceaadcb5a3f304321bc4c620cbba7d4268b46a0fd95178f5e7fc929ef26bed3a67c2aad6e0e3d292c306d8dc2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/FClZlLMF/versions/DSQo4W8c/farmers-cutting-nethers-exoticism-1.21.1-1.0.jar'
+
+[update.modrinth]
+mod-id = 'FClZlLMF'
+version = 'DSQo4W8c'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'R2OftAxM'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = '3e4LaIlU'
+type = 'REQUIRED'

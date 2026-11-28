@@ -1,0 +1,94 @@
+{
+	"mn.stellarity.music.end.voide": {
+		"sounds": [
+			{
+				"name": "stellarity:music/end/voide"
+			}
+		]
+	},
+	"mn.stellarity.music.the": {
+		"sounds": [
+			{
+				"name": "stellarity:music/the"
+			}
+		]
+	},
+	"mn.stellarity.music.threshold": {
+		"sounds": [
+			{
+				"name": "stellarity:music/threshold"
+			}
+		]
+	},
+	"mn.stellarity.music.to_the_beggining": {
+		"sounds": [
+			{
+				"name": "stellarity:music/to_the_beggining"
+			}
+		]
+	},
+	"mn.stellarity.music.boss.hiroai_shoots_a_strange_bird": {
+		"sounds": [
+			{
+				"name": "stellarity:music/boss/hiroai_shoots_a_strange_bird"
+			}
+		]
+	},
+	"mn.stellarity.music.boss.kingdom_of_nothingness": {
+		"sounds": [
+			{
+				"name": "stellarity:music/boss/kingdom_of_nothingness"
+			}
+		]
+	},
+	"mn.stellarity.music.boss.precipice_stereo": {
+		"sounds": [
+			{
+				"name": "stellarity:music/boss/precipice_stereo"
+			}
+		]
+	},
+	"mn.stellarity.music.end.eleven": {
+		"sounds": [
+			{
+				"name": "stellarity:music/end/eleven"
+			}
+		]
+	},
+	"mn.stellarity.music.end.excuse": {
+		"sounds": [
+			{
+				"name": "stellarity:music/end/excuse"
+			}
+		]
+	},
+	"mn.stellarity.music.end.intro": {
+		"sounds": [
+			{
+				"name": "stellarity:music/end/intro"
+			}
+		]
+	},
+	"mn.stellarity.music.end.ki": {
+		"sounds": [
+			{
+				"name": "stellarity:music/end/ki"
+			}
+		]
+	},
+	"mn.stellarity.music.fires_of_hokkai": {
+		"sounds": [
+			{
+				"name": "stellarity:records/fires_of_hokkai"
+			}
+		]
+	},
+	"mn.stellarity.music.deviants_light_music_box": {
+		"sounds": [
+			{
+				"name": "stellarity:records/deviants_light_music_box"
+			}
+		]
+	}
+
+}

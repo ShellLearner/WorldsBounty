@@ -1,0 +1,79 @@
+{
+  "items": [
+    {
+      "source_item": "minecraft:apple",
+      "nutritions": {
+        "fruits": 0.025
+      }
+    },
+    {
+      "source_item": "minecraft:potato",
+      "nutritions": {
+        "vegetables": 0.01,
+        "grains": 0.005
+      }
+    },
+    {
+      "source_item": "minecraft:milk_bucket",
+      "nutritions": {
+        "proteins": 0.045
+      }
+    },
+    {
+      "source_item": "farmersdelight:milk_bottle",
+      "nutritions": {
+        "proteins": 0.015
+      }
+    },
+    {
+      "source_item": "minecraft:baked_potato",
+      "nutritions": {
+        "vegetables": 0.02,
+        "grains": 0.02
+      }
+    },
+    {
+      "source_item": "minecraft:pumpkin_pie",
+      "nutritions": {
+        "proteins": 0.01,
+        "vegetables": 0.015,
+        "fruits": 0.015,
+        "sugars": 0.01
+      }
+    },
+    {
+      "source_item": "minecraft:poisonous_potato",
+      "nutritions": {
+        "vegetables": 0.01
+      }
+    },
+    {
+      "source_item": "minecraft:mushroom_stew",
+      "nutritions": {
+        "vegetables": 0.03,
+        "proteins": 0.01
+      }
+    },
+    {
+      "source_item": "minecraft:suspicious_stew",
+      "nutritions": {
+        "vegetables": 0.03,
+        "proteins": 0.01
+      }
+    },
+    {
+      "source_item": "minecraft:rabbit_stew",
+      "nutritions": {
+        "proteins": 0.04,
+        "vegetables": 0.04,
+        "grains": 0.02
+      }
+    },
+    {
+      "source_item": "farmersdelight:hot_cocoa",
+      "nutritions": {
+        "sugars": 0.03
+      }
+    }
+  ]
+}

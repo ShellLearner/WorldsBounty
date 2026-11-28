@@ -1,0 +1,11 @@
+{
+  "source_item": "ramadandelight:raw_bourek",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "vegetables": 0.015,
+    "proteins": 0.015,
+    "grains": 0.005
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_item": "farmersdelight:pumpkin_pie_slice",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.0025,
+    "fruits": 0.0038,
+    "proteins": 0.0025,
+    "vegetables": 0.0038
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "source_item": "fungidelight:inky_caps_salad",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "vegetables": 0.05
+  }
+}

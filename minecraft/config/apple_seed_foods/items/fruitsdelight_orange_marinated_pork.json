@@ -1,0 +1,11 @@
+{
+  "source_item": "fruitsdelight:orange_marinated_pork",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "fruits": 0.04,
+    "proteins": 0.04,
+    "vegetables": 0.01
+  }
+}

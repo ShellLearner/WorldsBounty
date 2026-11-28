@@ -1,0 +1,10 @@
+{
+  "source_item": "youkaisfeasts:lamprey_skewer",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.02,
+    "proteins": 0.07
+  }
+}

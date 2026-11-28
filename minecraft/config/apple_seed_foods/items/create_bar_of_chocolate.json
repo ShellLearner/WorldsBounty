@@ -1,0 +1,10 @@
+{
+  "source_item": "create:bar_of_chocolate",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.03,
+    "proteins": 0.015
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "source_item": "netherexotics:curious_fruits_salad",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.0402,
+    "proteins": 0.005,
+    "vegetables": 0.01
+  }
+}

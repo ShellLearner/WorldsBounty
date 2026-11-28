@@ -1,0 +1,11 @@
+{
+  "source_item": "fruitsdelight:durian_pie",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.005,
+    "grains": 0.015,
+    "fruits": 0.02
+  }
+}

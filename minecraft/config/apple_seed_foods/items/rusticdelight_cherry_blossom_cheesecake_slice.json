@@ -1,0 +1,10 @@
+{
+  "source_item": "rusticdelight:cherry_blossom_cheesecake_slice",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 0.015,
+    "grains": 0.0025
+  }
+}

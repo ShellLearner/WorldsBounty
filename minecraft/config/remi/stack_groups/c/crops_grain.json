@@ -1,0 +1,7 @@
+{
+  "type": "remi:tag",
+  "id": "c:crops/grain",
+  "tag": "c:crops/grain",
+  "registry": "minecraft:item",
+  "enabled": false
+}

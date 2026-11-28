@@ -1,0 +1,9 @@
+{
+  "source_item": "youkaisfeasts:cornflower_tea",
+  "enable_tag_search": false,
+  "comment": "Edit this file to add custom nutrition values",
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 2.0E-4
+  }
+}

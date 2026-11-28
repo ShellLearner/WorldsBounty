@@ -1,0 +1,7 @@
+{
+  "pack": {
+    "pack_format": 63,
+    "supported_formats": {"min_inclusive": 1, "max_inclusive": 1000},
+    "description": "\u00A7bNewer Music Backported to Older Versions! V.U-1.3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "source_item": "youkaisfeasts:yellow_tea",
+  "comment": "Edit this file to add custom nutrition values",
+  "enable_tag_search": false,
+  "auto_calculated": false,
+  "nutritions": {
+    "sugars": 2.0E-4
+  }
+}
