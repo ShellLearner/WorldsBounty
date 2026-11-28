@@ -52,7 +52,11 @@ jobs:
           git -C "$publish_dir" config user.name "github-actions[bot]"
           git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C "$publish_dir" add -A
-          git -C "$publish_dir" commit -m "Build Packwiz latest snapshot"
+          if ! git -C "$publish_dir" diff --cached --quiet; then
+            git -C "$publish_dir" commit -m "Build Packwiz latest snapshot"
+          else
+            echo "Resolved Packwiz snapshot already matches the source commit."
+          fi
           git -C "$publish_dir" tag --force latest HEAD
           git -C "$publish_dir" push origin refs/tags/latest --force
 
@@ -94,7 +98,11 @@ jobs:
           git -C "$publish_dir" config user.name "github-actions[bot]"
           git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git -C "$publish_dir" add -A
-          git -C "$publish_dir" commit -m "Build Packwiz release ${RELEASE_TAG}"
+          if ! git -C "$publish_dir" diff --cached --quiet; then
+            git -C "$publish_dir" commit -m "Build Packwiz release ${RELEASE_TAG}"
+          else
+            echo "Resolved Packwiz snapshot already matches the source commit."
+          fi
           git -C "$publish_dir" tag --force latest HEAD
           git -C "$publish_dir" archive \
             --format=zip \
