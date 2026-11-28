@@ -10,7 +10,7 @@ x-prismlauncher-version-number = 'irons_lib-1.21.1-2.4.0'
 hash = 'de1eda4fd210ac622ef8df8e3245366ca0da5491'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
+url = "https://www.curseforge.com/"
 
 [update.curseforge]
 file-id = 9687938

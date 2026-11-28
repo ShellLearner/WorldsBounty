@@ -10,7 +10,7 @@ x-prismlauncher-version-number = 'sabletrees-neoforge-1.21.1-0.7.0.jar'
 hash = '941aea082be96c0520ee4183a8a00103919bf76a'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
+url = "https://www.curseforge.com/"
 
 [update.curseforge]
 file-id = 9818904

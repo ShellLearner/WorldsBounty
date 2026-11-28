@@ -3574,7 +3574,7 @@ metafile = true
 
 [[files]]
 file = "mods/badoptimizations.pw.toml"
-hash = "228db65b050f0848d7c33d4abfe823a36fc2acdb6a6238f27d5394ce3f676654"
+hash = "eca7be431b8bce5dfdd757f31a37fde845e2df8e0ccc63cd41c5ad6c93037e97"
 metafile = true
 
 [[files]]
@@ -3634,7 +3634,7 @@ metafile = true
 
 [[files]]
 file = "mods/configured.pw.toml"
-hash = "c4498a2dc060c3bee0f6c2df2bb618f6adc289375c7984d3d02a848fee808ec0"
+hash = "077c0a910653385c1cc4763dbb65a960d31503b7422f78ab90e19b18f568f336"
 metafile = true
 
 [[files]]
@@ -3994,7 +3994,7 @@ metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
-hash = "8cd55e7e2b05bd3822a4913c50c283c7b19fd27ceda3d27e7ebffab88255cd85"
+hash = "800a9610b6853cdde604cfc0c8c78196f2fdccaf2c184a3a160d8bc1c007e6a2"
 metafile = true
 
 [[files]]
@@ -4009,12 +4009,12 @@ metafile = true
 
 [[files]]
 file = "mods/irons-artifice.pw.toml"
-hash = "32aaadabee2744a8b8fbb4fca4fb3ec24a862ca8bd2fbf8441376dbcb98f3cc4"
+hash = "3b50ca514961afcdb687bfed9deacc2e1106466bff7169bcf4035cb4117d0725"
 metafile = true
 
 [[files]]
 file = "mods/irons-lib.pw.toml"
-hash = "24d0f27af7a34fcbe962ad5f8fec88504341b00c5df83f04180af5da9a29dfbc"
+hash = "a0824f111d3b08cd8a677bb95e0aa250c71fba7c66446598eff97a88e05dd1e9"
 metafile = true
 
 [[files]]
@@ -4039,7 +4039,7 @@ metafile = true
 
 [[files]]
 file = "mods/just-enough-threads.pw.toml"
-hash = "76f475274e051ccf72df015ed968a261172c1d7bda71fc5748ff3c4a4903f16f"
+hash = "81ccec1df9ac95bcc257f333759178a6a6b2b44a336ae1cb0913003686a4f2ca"
 metafile = true
 
 [[files]]
@@ -4124,7 +4124,7 @@ metafile = true
 
 [[files]]
 file = "mods/music-notification.pw.toml"
-hash = "e53cf864ae81f2ea34257d4611d462ed9f16ec43854c9ba85491a4d8f8668566"
+hash = "53d67c6e7d8d9146a9d969c598c59f902b429df39f1d66524cfc816b501e7df0"
 metafile = true
 
 [[files]]
@@ -4174,7 +4174,7 @@ metafile = true
 
 [[files]]
 file = "mods/playerlocatorplus-neoforged.pw.toml"
-hash = "288ebaad23def000c50e4ed409903b529ec0bf448706b5a9f43801afad2705ce"
+hash = "2ddca1d1577f9de6176170b2edabdc9ded651cf986304634e89014a85913978f"
 metafile = true
 
 [[files]]
@@ -4249,7 +4249,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable-trees.pw.toml"
-hash = "f247e1d7cb382bfe929649fd2ed3bee0173f29b4c99fb2b45c0088bbee40ee45"
+hash = "1011fbd414a85c61ec6e722f4677f89e65d1dd95835c49a56eae8ef4e2e5a430"
 metafile = true
 
 [[files]]

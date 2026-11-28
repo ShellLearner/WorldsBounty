@@ -48,6 +48,35 @@ def fetch_version(version_id: str) -> dict:
         raise SystemExit(f"Could not resolve Modrinth version {version_id}: {error}")
 
 
+def make_empty_curseforge_urls_parseable(mods_dir: Path) -> None:
+    """The installer parses download.url even when CurseForge metadata supplies it."""
+    for path in mods_dir.rglob("*.pw.toml"):
+        lines = path.read_text(encoding="utf-8").splitlines()
+        in_download = False
+        mode = None
+        changed = False
+
+        for index, line in enumerate(lines):
+            stripped = line.strip()
+            if stripped.startswith("[") and stripped.endswith("]"):
+                in_download = stripped == "[download]"
+                mode = None
+                continue
+            if not in_download or "=" not in line:
+                continue
+
+            key, value = (part.strip() for part in line.split("=", 1))
+            value = value.strip("\"'")
+            if key == "mode":
+                mode = value
+            elif key == "url" and mode == "metadata:curseforge" and not value:
+                lines[index] = 'url = "https://www.curseforge.com/"'
+                changed = True
+
+        if changed:
+            path.write_text("\n".join(lines) + "\n", encoding="utf-8")
+
+
 def main() -> None:
     pack_root = Path(sys.argv[1]).resolve()
     mods_dir = pack_root / "mods"
@@ -87,6 +116,8 @@ def main() -> None:
             "",
         ]
         (mods_dir / f"{slug}.pw.toml").write_text("\n".join(lines), encoding="utf-8")
+
+    make_empty_curseforge_urls_parseable(mods_dir)
 
 
 if __name__ == "__main__":

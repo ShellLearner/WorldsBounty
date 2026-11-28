@@ -11,7 +11,7 @@ x-prismlauncher-version-number = 'ImmediatelyFast 1.6.15'
 hash = 'f991166f7c82b493481c876e3c83c9fac4159671'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
+url = "https://www.curseforge.com/"
 
 [update.curseforge]
 file-id = 9165518

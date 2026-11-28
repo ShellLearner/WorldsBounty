@@ -10,7 +10,7 @@ x-prismlauncher-version-number = 'Configured 2.6.3'
 hash = 'e977d86eec39d49295df4e2c4265d6710ae065e8'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
+url = "https://www.curseforge.com/"
 
 [update.curseforge]
 file-id = 7276577
