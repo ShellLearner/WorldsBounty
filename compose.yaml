@@ -1,0 +1,16 @@
+services:
+  minecraft:
+    image: itzg/minecraft-server:latest
+    pull_policy: daily
+    tty: true
+    stdin_open: true
+    ports:
+      - "25565:25565"
+    environment:
+      EULA: "TRUE"
+      TYPE: NEOFORGE
+      VERSION: "1.21.1"
+      NEOFORGE_VERSION: "21.1.265"
+      PACKWIZ_URL: ${PACKWIZ_URL:-https://raw.githubusercontent.com/ShellLearner/WorldsBounty/latest/pack.toml}
+    volumes:
+      - ./data:/data

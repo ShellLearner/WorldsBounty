@@ -1,0 +1,120 @@
+name: Validate and release Packwiz pack
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+      - name: Install Packwiz
+        run: go install github.com/packwiz/packwiz@latest
+      - name: Check Packwiz index is current
+        run: |
+          packwiz refresh
+          git diff --exit-code -- pack.toml index.toml
+
+  publish-latest:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: worlds-bounty-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+      - name: Install Packwiz
+        run: go install github.com/packwiz/packwiz@latest
+      - name: Build and publish the latest Packwiz snapshot
+        run: |
+          publish_dir="$RUNNER_TEMP/worlds-bounty-published"
+          git worktree add --detach "$publish_dir" "$GITHUB_SHA"
+          python3 .github/scripts/resolve_modrinth_pins.py "$publish_dir"
+          (cd "$publish_dir" && "$(go env GOPATH)/bin/packwiz" refresh)
+          git -C "$publish_dir" config user.name "github-actions[bot]"
+          git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$publish_dir" add -A
+          git -C "$publish_dir" commit -m "Build Packwiz latest snapshot"
+          git -C "$publish_dir" tag --force latest HEAD
+          git -C "$publish_dir" push origin refs/tags/latest --force
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: validate
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: worlds-bounty-release
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.x'
+      - name: Install Packwiz
+        run: go install github.com/packwiz/packwiz@latest
+      - name: Check release tag matches pack version
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          pack_version="$(python3 -c 'import tomllib; print(tomllib.load(open("pack.toml", "rb"))["version"])')"
+          test "$RELEASE_TAG" = "v$pack_version" || {
+            echo "Tag $RELEASE_TAG must match pack.toml version v$pack_version" >&2
+            exit 1
+          }
+      - name: Build the published Packwiz snapshot
+        env:
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          publish_dir="$RUNNER_TEMP/worlds-bounty-published"
+          git worktree add --detach "$publish_dir" "$GITHUB_SHA"
+          python3 .github/scripts/resolve_modrinth_pins.py "$publish_dir"
+          (cd "$publish_dir" && "$(go env GOPATH)/bin/packwiz" refresh)
+          git -C "$publish_dir" config user.name "github-actions[bot]"
+          git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C "$publish_dir" add -A
+          git -C "$publish_dir" commit -m "Build Packwiz release ${RELEASE_TAG}"
+          git -C "$publish_dir" tag --force latest HEAD
+          git -C "$publish_dir" archive \
+            --format=zip \
+            --prefix="worlds-bounty-${RELEASE_TAG}/" \
+            --output="$GITHUB_WORKSPACE/worlds-bounty-${RELEASE_TAG}-packwiz-source.zip" \
+            latest pack.toml index.toml config mods resourcepacks options.txt
+          echo "PUBLISH_DIR=$publish_dir" >> "$GITHUB_ENV"
+      - name: Publish GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.ref_name }}
+        run: |
+          if ! gh release view "$RELEASE_TAG" >/dev/null 2>&1; then
+            gh release create "$RELEASE_TAG" \
+              --title "World's Bounty $RELEASE_TAG" \
+              --generate-notes
+          fi
+          gh release upload "$RELEASE_TAG" \
+            "worlds-bounty-${RELEASE_TAG}-packwiz-source.zip" --clobber
+          gh release edit "$RELEASE_TAG" --latest
+      - name: Update Packwiz latest URL
+        run: |
+          git -C "$PUBLISH_DIR" push origin refs/tags/latest --force

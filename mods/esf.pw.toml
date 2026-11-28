@@ -1,0 +1,25 @@
+filename = 'entity_sound_features-0.8.2-1.21-neoforge.jar'
+name = 'Entity Sound Features'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.8.2-neoforge-1.21'
+
+[download]
+hash = 'da1c5fbe0217b05cff471bcb5220b31de09f8f5e5259ce0a8493c4af470a29e4e2a6b560c5b50f1bf2d7009f30e411d84faf00e6607c597b6cba4bcd293199d4'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/IMuO8COj/versions/eafVUs7O/entity_sound_features-0.8.2-1.21-neoforge.jar'
+
+[update.modrinth]
+mod-id = 'IMuO8COj'
+version = 'eafVUs7O'
+
+[[x-prismlauncher-dependencies]]
+addonId = '4I1XuqiY'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'BVzZfTc1'
+type = 'REQUIRED'

@@ -1,0 +1,29 @@
+filename = 'ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar'
+name = 'Shoulder Surfing Reloaded'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-5.3.1+neoforge'
+
+[download]
+hash = '62700a37028649d2c6ef2b3d22c0b53ff3f7c0aa964bcb9a3e6bff25116492c39900676a816e939b164cc6e44304905159a32b28629dc2db878e9a3da9b9c11b'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/kepjj2sy/versions/ESA9aXtk/ShoulderSurfing-NeoForge-1.21.1-5.3.1.jar'
+
+[update.modrinth]
+mod-id = 'kepjj2sy'
+version = 'ESA9aXtk'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'GaaqfxoS'
+type = 'INCOMPATIBLE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'Q5UvqqQd'
+type = 'INCOMPATIBLE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'G1s2WpNo'
+type = 'INCOMPATIBLE'

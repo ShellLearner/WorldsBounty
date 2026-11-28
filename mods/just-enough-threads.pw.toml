@@ -1,0 +1,21 @@
+filename = 'justenoughthreads-0.14.9-1.21.1.jar'
+name = 'Just Enough Threads'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'Just Enough Threads 0.14.9 - MC 1.21.1 (neoforge)'
+
+[download]
+hash = '896664c5bd5bd1f4beba46fc9287d81d8688b2cb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+url = ''
+
+[update.curseforge]
+file-id = 9568168
+project-id = 1605658
+
+[[x-prismlauncher-dependencies]]
+addonId = '238222'
+type = 'REQUIRED'

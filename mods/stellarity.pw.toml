@@ -1,0 +1,18 @@
+filename = 'Stellarity-3.1.0.jar'
+name = 'Stellarity'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '3.1.0+mod'
+
+[download]
+hash = 'd33f2b2760f5b4cd82626143703c59eb36ee835deecdbab6fc14b4c4aae89794ad499b9314eebbab75b44d82705ae2b9da40058f98f8f0ebc9ac38bbb435fc37'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/bZgeDzN8/versions/YDz5uYNs/Stellarity-3.1.0.jar'
+
+[update.modrinth]
+mod-id = 'bZgeDzN8'
+version = 'YDz5uYNs'

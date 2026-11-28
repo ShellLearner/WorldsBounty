@@ -1,0 +1,21 @@
+filename = 'tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar'
+name = 'Tiny Takeover Backport'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.8.3-1.21.1-neoforge'
+
+[download]
+hash = '13250f2787c28c847d5f3b9b58844f8d6a4a49675ef3ce03ad057550c59eb57483c92ba74502e0d7c36cc96c5ef4e9e3a944ac224eba7d5cb62b9d38357669cf'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/F4TmfqsY/versions/Yvtqssut/tiny_takeover_backport-neoforge-1.21.1-1.8.3.jar'
+
+[update.modrinth]
+mod-id = 'F4TmfqsY'
+version = 'Yvtqssut'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1eAoo2KR'
+type = 'REQUIRED'

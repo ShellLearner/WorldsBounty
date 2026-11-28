@@ -1,0 +1,12 @@
+# Mod files are downloaded from their .pw.toml metadata and must not be duplicated.
+*.jar
+
+# Prism Launcher instance metadata contains this machine's Java executable path.
+instance.cfg
+
+# Repository-only files that are not part of the Minecraft instance.
+.github/
+compose.yaml
+README.md
+Screenshot 2026-04-19 205142.png
+mmc-pack.json
