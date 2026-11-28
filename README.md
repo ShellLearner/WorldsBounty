@@ -62,11 +62,6 @@ For Prism, use this as the pre-launch command after putting
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar -g -s client https://raw.githubusercontent.com/ShellLearner/WorldsBounty/latest/pack.toml
 ```
 
-The included `compose.yaml` starts an itzg NeoForge server using the same
-Packwiz URL. Run `docker compose up -d` from this directory. The repository must
-be public for friends and an unauthenticated server to fetch its raw Packwiz
-files.
-
 The release pins Hands-On Vanilla 1.2.5 with Diegesis 1.0.0-beta.19.2; that
 Hands-On Vanilla release lists beta.19.2 as its matching Diegesis dependency.
 This avoids relying on the current Hands-On Vanilla 1.2.6 dependency on a
