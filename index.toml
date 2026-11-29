@@ -3533,6 +3533,10 @@ file = "config/youkaisfeasts-server.toml"
 hash = "d345be6a77cb6702cd7b6527e9c731db48750fcd9da454c6367ca56c3fc75b94"
 
 [[files]]
+file = "icon.png"
+hash = "d7ea168fe6eac57b54be51bfe5e3af228cae4350c35317d1974179aedea1070c"
+
+[[files]]
 file = "mods/aeronautics-display-link-fix.pw.toml"
 hash = "75770094d937739337f95035239bc622632d1dd12bcc6faa5ac1960d55b1c242"
 metafile = true
@@ -4451,10 +4455,6 @@ metafile = true
 file = "mods/yacl.pw.toml"
 hash = "2c3c1a470e0aadb71f40f2eade67760b9452b3d6c23e039239aeeded0e72c5ca"
 metafile = true
-
-[[files]]
-file = "options.txt"
-hash = "a59579ff6786525e2dc595bbafdbe45eb46e836344b4ab6da984988bcfdaddbb"
 
 [[files]]
 file = "resourcepacks/Fancy Crops v1.3.zip"
