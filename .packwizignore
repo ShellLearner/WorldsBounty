@@ -3,6 +3,7 @@
 
 # Prism Launcher instance metadata contains this machine's Java executable path.
 instance.cfg
+options.txt
 
 # Repository-only files that are not part of the Minecraft instance.
 .github/
