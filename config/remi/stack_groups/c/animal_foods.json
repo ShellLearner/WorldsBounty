@@ -1,7 +1,0 @@
-{
-  "type": "remi:tag",
-  "id": "c:animal_foods",
-  "tag": "c:animal_foods",
-  "registry": "minecraft:item",
-  "enabled": false
-}
