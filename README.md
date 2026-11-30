@@ -14,6 +14,13 @@ pack files, run:
 packwiz refresh
 ```
 
+To refresh and stage `index.toml` automatically before each commit, enable the
+repository's pre-commit hook once:
+
+```sh
+git config core.hooksPath .githooks
+```
+
 The folders in this repository match the contents of a Minecraft instance
 (`config/`, `mods/`, and `resourcepacks/`). Do not copy downloaded `.jar` files
 into the pack source. They are excluded by `.packwizignore` and are fetched by

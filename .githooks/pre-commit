@@ -1,0 +1,13 @@
+#!/bin/sh
+set -eu
+
+repo_root=$(git rev-parse --show-toplevel)
+cd "$repo_root"
+
+if ! command -v packwiz >/dev/null 2>&1; then
+	echo "pre-commit: packwiz is required to refresh the index" >&2
+	exit 1
+fi
+
+packwiz refresh
+git add -- index.toml pack.toml
