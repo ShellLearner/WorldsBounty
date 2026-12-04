@@ -3592,6 +3592,11 @@ hash = "49f7c244d4796ad3b4157b80afd5cf6166f1fcb3c8f942fe88135203581737e2"
 metafile = true
 
 [[files]]
+file = "mods/nobcraft-fixes.pw.toml"
+hash = "17630623c3b6705a06908a78a061d8122740e9beaeff0ce24c8b2a76aaf824d6"
+metafile = true
+
+[[files]]
 file = "mods/nyfs-spiders.pw.toml"
 hash = "0838f13e3ece57190f9f7b3b7a7c4ea41f039f7bad7130f9c9d48254fa9c9c50"
 metafile = true
