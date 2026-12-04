@@ -47,7 +47,6 @@ jobs:
         run: |
           publish_dir="$RUNNER_TEMP/worlds-bounty-published"
           git worktree add --detach "$publish_dir" "$GITHUB_SHA"
-          python3 .github/scripts/resolve_modrinth_pins.py "$publish_dir"
           (cd "$publish_dir" && "$(go env GOPATH)/bin/packwiz" refresh)
           git -C "$publish_dir" config user.name "github-actions[bot]"
           git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -55,7 +54,7 @@ jobs:
           if ! git -C "$publish_dir" diff --cached --quiet; then
             git -C "$publish_dir" commit -m "Build Packwiz latest snapshot"
           else
-            echo "Resolved Packwiz snapshot already matches the source commit."
+            echo "Packwiz snapshot already matches the source commit."
           fi
           git -C "$publish_dir" tag --force latest HEAD
           git -C "$publish_dir" push origin refs/tags/latest --force
@@ -93,7 +92,6 @@ jobs:
         run: |
           publish_dir="$RUNNER_TEMP/worlds-bounty-published"
           git worktree add --detach "$publish_dir" "$GITHUB_SHA"
-          python3 .github/scripts/resolve_modrinth_pins.py "$publish_dir"
           (cd "$publish_dir" && "$(go env GOPATH)/bin/packwiz" refresh)
           git -C "$publish_dir" config user.name "github-actions[bot]"
           git -C "$publish_dir" config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -101,7 +99,7 @@ jobs:
           if ! git -C "$publish_dir" diff --cached --quiet; then
             git -C "$publish_dir" commit -m "Build Packwiz release ${RELEASE_TAG}"
           else
-            echo "Resolved Packwiz snapshot already matches the source commit."
+            echo "Packwiz snapshot already matches the source commit."
           fi
           git -C "$publish_dir" tag --force latest HEAD
           git -C "$publish_dir" archive \
