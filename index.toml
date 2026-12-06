@@ -22,7 +22,7 @@ hash = "688aee4526ec3595f392fd1e29b6e7740a3a46985cfbfd1f82808dc4672e2919"
 
 [[files]]
 file = "config/NoChatRestrictions.json"
-hash = "c70b24583ea7669906c78cb89b6637f42cd52f9f210c9f44bf5eaf6464605306"
+hash = "9c7ef196d3bf59425db9cf25b63f35b55e55c45ffa1719fd551150c7d185d11b"
 
 [[files]]
 file = "config/adlf-common.toml"
@@ -46,7 +46,7 @@ hash = "70fde1642118bbd7c7a11541c4ae53bc46268281f473c6e6e20ad42c89be2c0d"
 
 [[files]]
 file = "config/amendments-common.toml"
-hash = "6399e672f56508bb93f52be014467c71832fa0cf03be461dedadbb4872708bcc"
+hash = "792c06ecc6005f26932b34dd59af9e2b19936afcf9a859b6270997b6e364c426"
 
 [[files]]
 file = "config/apple_seed_foods/items/create_bar_of_chocolate.json"
@@ -2449,6 +2449,14 @@ file = "config/barehanded-server.json"
 hash = "f196e598f1f27a167d4297cea2906038ac7c36bc1921a15e300550379c5675dd"
 
 [[files]]
+file = "config/bettertridents-common.toml"
+hash = "aa4f677780b16d770afb7f30cb157d4192be9042582667fcc837f26de411e980"
+
+[[files]]
+file = "config/bettertridents-server.toml"
+hash = "0ad8da5df228545e8f6852c8962e23d9d979a9a1e59fdea5a2196352a4300922"
+
+[[files]]
 file = "config/bits_n_bobs-common.toml"
 hash = "00757ada43adbcaa5be2a9faf0ef5daf7a24a0db6846a12ec75b747bee0bd033"
 
@@ -2465,8 +2473,16 @@ file = "config/bountiful/errors.log"
 hash = "311d64b918a9817451cd2c0af1265fc30a69d27bbaacfbb7be17c432c07f528e"
 
 [[files]]
+file = "config/brewinandchewin-common.toml"
+hash = "47a015989efd4754fbf33a225f07328998919fde0a2b388c6fdf8316f38bf19a"
+
+[[files]]
 file = "config/civil.properties"
 hash = "f70bcd694095ad7c749409eb69f569569fd79bfa9eb60708a907050435f2292c"
+
+[[files]]
+file = "config/climbable_ropes-server.toml"
+hash = "54c68b969f18965c7fd3c57aa147ef659a89187cedf73d48fb5bfb598ce81242"
 
 [[files]]
 file = "config/cloudworks_api-common.toml"
@@ -2499,6 +2515,10 @@ hash = "0d33794064d4c04e194f19dc175823b85c78c3b052f2f7c32ca6ba72e6fa476b"
 [[files]]
 file = "config/contraptionlights-server.toml"
 hash = "b11c0b524acf2335f12e7f1be97d13073dfe5226a43f88878635f48a1bf3a875"
+
+[[files]]
+file = "config/copperagebackport.json"
+hash = "ba471869435acb04b8cef09d34809f553f5dbc202a192061b5e9d4a71a45aba1"
 
 [[files]]
 file = "config/create-common.toml"
@@ -2535,6 +2555,10 @@ hash = "60bad6819e405b276d23b238592add8c7ec92062951d83a812d25a63ab5b6b83"
 [[files]]
 file = "config/create_integrated_farming-server.toml"
 hash = "dffb87d7a4ab31553581fb2c84fd602ee77f407804dc05adb0963fb02a790a4a"
+
+[[files]]
+file = "config/createsky-server.toml"
+hash = "96777565b13811c013dd53bdc2816a0c920245d7780c1b1d1bfbf7a004e18291"
 
 [[files]]
 file = "config/curios-common.toml"
@@ -2610,7 +2634,7 @@ hash = "1356f9d52b2dcb2afa5a593e53c286d9c1c3778a6f8b1cf761953b185b7dce78"
 
 [[files]]
 file = "config/fletchery_expanded.json"
-hash = "654fc25304341e496c38bf918bed5f1be28c1ac9ab9a1cd8e50076d51cc411fb"
+hash = "3de3f4a62a316db8bedf49426f8dec303a0d435338c3ef0b51fff593a1769ddb"
 
 [[files]]
 file = "config/fml.toml"
@@ -2642,7 +2666,7 @@ hash = "1edcf05fed4f35ced2327dfb701c8d25887dc65e178efb2523fc9ea4e5021d2e"
 
 [[files]]
 file = "config/handson_delight.properties"
-hash = "a6f7885ee7ab8b123cca0a554d8239c5e8b16f6f57387c64f30410285d125984"
+hash = "7b12e75c492d09e7479c239bc2af3438b07837134c2adda3fdc889b799a11498"
 
 [[files]]
 file = "config/handson_vanilla.properties"
@@ -2653,8 +2677,12 @@ file = "config/hostile_skies-common.toml"
 hash = "eabc62a46479e7cde4d374d0f1972fc13a6626030d6b694ed4edf88412c2050f"
 
 [[files]]
+file = "config/hostileharmony-common.toml"
+hash = "dc2b34476f45281b71089f265fc28d46b76a5f6b0e6a2d84b63fe1e8eef8c6e1"
+
+[[files]]
 file = "config/immediatelyfast.json"
-hash = "1fe0d229b7eff89707588558acbd83fe0115343cf846cba6a70b0fd099374ab7"
+hash = "a6c9d147a51c9e432c5c74c00285cfc5ba8b6fa4a0c6686051a7168b158d0d7a"
 
 [[files]]
 file = "config/irons_artifice-server.toml"
@@ -2690,7 +2718,7 @@ hash = "d143422ba3144d592e3627874cec2d980f4ce0e3c776bdbd109919dde3c5f4c2"
 
 [[files]]
 file = "config/kiwi-common.yaml"
-hash = "1c3eefaadd4c8ab90d206700ff8565ef5bb73bb4abb0a39c02565a96af3d894c"
+hash = "202b5a7ab19c1cfff344bd6546be24f8c10a3e92632551ca83ab636016e9d72f"
 
 [[files]]
 file = "config/l2configs/l2damagetracker-server.toml"
@@ -2698,7 +2726,11 @@ hash = "6d28810ba07b69d97a23a4ba23cb6d4d9df2b4f40681333eea4d77d14c16c2d7"
 
 [[files]]
 file = "config/lithostitched.json"
-hash = "2adf8deb966e689b522fea3c0ac0a4c6bb056a0f21f7100a9be2e238d2590548"
+hash = "ce8ab190281862b0554c92043c2bf8af106fbe4116bcd6dab433f6506781dbc0"
+
+[[files]]
+file = "config/locatorbar.json"
+hash = "8924df078d7052cac034537c84d0e1dbb7e73b26bd409f2e65e7596eb97bbfee"
 
 [[files]]
 file = "config/lootr-common.toml"
@@ -2706,7 +2738,7 @@ hash = "4723a176b1e5fe7a42013245bb284ad240ba147cc8f3fac3d2d78e12b6f5eb5b"
 
 [[files]]
 file = "config/map_atlases-common.toml"
-hash = "f45180916d68ca3e8e8220f78c02d2cd598b8be88794f9ffd9e1a6fd1be32ad7"
+hash = "7e6c7164aff5dfb227688ed085c10338d974636e8ecc040f840e8552aaea7a9b"
 
 [[files]]
 file = "config/modernfix-common.toml"
@@ -2714,7 +2746,7 @@ hash = "72ca2bcea2a9946a3a54842f14eff6f7b47d8fc96ef497c1b56406643b153fd7"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "d84d69c44e5328afe98c47b57dbf4cae055c41d052aa061d27b6dc5fc6804752"
+hash = "cda1de84880f439d9c8a025861a483d51972e76b8a5a6a253dd0196aec821ac5"
 
 [[files]]
 file = "config/moonlight-common.toml"
@@ -2814,7 +2846,7 @@ hash = "fbcf40465f120ceac12fdc297e8e196ca2774936406404165402d94009f0e53c"
 
 [[files]]
 file = "config/snowrealmagic-common.yaml"
-hash = "9a68de3e1a28e68cb70b8b8525c664117c7371908d34cd6eb5c19b77ed3d9ee4"
+hash = "8ec1930ba134761845c457ac283c5945877dc3672a9180ca6b49cd15e5c00c79"
 
 [[files]]
 file = "config/soaring_phantoms/config.toml"
@@ -2849,12 +2881,16 @@ file = "config/sound_physics_remastered/soundphysics.properties"
 hash = "d29dede3f214ee4b1aa03314f92c3f973c21ee6e26d173eba3d01a2083237b6d"
 
 [[files]]
+file = "config/spears-common.toml"
+hash = "8b767c48aea89647c0216f594d4a8549722cb290e3356ecfbb37d4132c8bd3dc"
+
+[[files]]
 file = "config/spelunkery-common.toml"
 hash = "f06f1f9ace3144a25de53309f05c5e2bd10da7177fbff2ccf2205f29923244c2"
 
 [[files]]
 file = "config/ssrd-common.toml"
-hash = "76959e1ea37c9e92f87fe0a60c121fe2614dcce62219de9b18d463ce3751b754"
+hash = "f02c4f19736ba21f48c0100128ad3208d2cec4e2fae2fa52b3a3b8639cc69c3c"
 
 [[files]]
 file = "config/streamsreflowing.properties"
@@ -2950,7 +2986,7 @@ hash = "a3440b61fdcd1dabfd525863005b3da7b281aab793a9a15ffa94d69b34f46449"
 
 [[files]]
 file = "config/tectonic.json"
-hash = "b245cc8ffe805f9285da292b7980397f88f5de2f6208c9e1b4c92758765d343c"
+hash = "f8159cd49fec4f6faefa98cff420db36861d71bba7aaa0a55c898b860da75f09"
 
 [[files]]
 file = "config/terrablender.toml"
@@ -2958,7 +2994,7 @@ hash = "cff6a9a0d415b19b9852844c0ad5bb2b1cfdb9fce12e729e7228a6521fc95927"
 
 [[files]]
 file = "config/terralith.json"
-hash = "e61688efb0d921340179e5377973d617ded2152cd208584105d94c74d9552536"
+hash = "eadc7fad5ce55fbcec25df521820d36c222d5b12f17006ed9fea34ebeb6fd01d"
 
 [[files]]
 file = "config/tiny_takeover_backport.json"

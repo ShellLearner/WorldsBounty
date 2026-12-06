@@ -8,7 +8,7 @@ snowNeverMelt: false
 snowSpawnMaxLightLevel: 9
 snowPersistMaxLightLevel: 11
 snowReduceFallDamage: true
-snowStepUpMultiplier: 1.0
+snowStepUpMultiplier: 0.5
 snowStepUpMaxIncrease: 1.0
 sustainGrassIfLayerMoreThanOne: true
 sneakSnowball: true

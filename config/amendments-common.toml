@@ -137,7 +137,7 @@
 	#Following pets teleport with you instantly when you teleport or go through a portal. Enderpearls will also keep you on your mount
 	pets_follow_teleports = true
 
-	[misc.treading_water_swim]
+	[misc.threading_water_swim]
 		#Holding jump in water keeps players at the surface with their head out instead of bobbing up and down
 		surface_swimming = true
 		#Float at the surface automatically, without holding jump. Sneak to dive
