@@ -1,0 +1,19 @@
+filename = 'hostileharmony-neoforge-1.21.1-1.1.0.jar'
+name = 'Hostile Harmony'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.1.0'
+
+[download]
+hash = 'e6611362176c33bfd07d0c27204d23d863f7b1d94f655e8353a9ea5ab8d33415079b4e80a7b6a2b3ad0dc9308264327fa0586852a663a5e241d9c6888927cd63'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VklCD9BR/versions/HJ3C2ZLY/hostileharmony-neoforge-1.21.1-1.1.0.jar'
+
+[update.modrinth]
+mod-id = 'VklCD9BR'
+version = 'HJ3C2ZLY'

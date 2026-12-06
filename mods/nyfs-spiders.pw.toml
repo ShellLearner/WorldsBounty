@@ -1,6 +1,6 @@
 filename = 'nyfsspiders-neoforge-1.21.1-3.0.2.jar'
 name = "Nyf's Spiders"
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]

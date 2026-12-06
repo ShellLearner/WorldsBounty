@@ -1,6 +1,6 @@
 filename = 'WeatherRefind-neoforge-1.21.1-v2.0.jar'
 name = 'WeatherRefind'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]

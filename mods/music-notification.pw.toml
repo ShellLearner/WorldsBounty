@@ -11,7 +11,7 @@ x-prismlauncher-version-number = '[Neoforge] MusicNotification 3.4.0 for 1.21.1'
 hash = '38b0b257ac124f35fad0797c08193419692c9be8'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = "https://www.curseforge.com/"
+url = ''
 
 [update.curseforge]
 file-id = 9333301

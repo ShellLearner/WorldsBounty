@@ -1,6 +1,6 @@
 filename = 'lexiconfig-neoforge-1.4.22-novel.jar'
 name = 'Lexiconfig'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [
     '1.21',

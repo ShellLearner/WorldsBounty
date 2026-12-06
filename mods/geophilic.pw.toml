@@ -1,6 +1,6 @@
 filename = 'Geophilic v3.7.mod.jar'
 name = 'Geophilic'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [

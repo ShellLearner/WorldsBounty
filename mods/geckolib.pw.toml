@@ -1,6 +1,6 @@
 filename = 'geckolib-neoforge-1.21.1-4.9.4.jar'
 name = 'GeckoLib 4'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]

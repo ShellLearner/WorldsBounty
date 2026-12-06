@@ -1,6 +1,6 @@
 filename = 'polymorph-neoforge-1.2.0+1.21.1.jar'
 name = 'Polymorph'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]

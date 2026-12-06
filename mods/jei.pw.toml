@@ -1,20 +1,20 @@
-filename = 'jei-1.21.1-neoforge-19.76.1.482.jar'
+filename = 'jei-1.21.1-neoforge-19.76.1.481.jar'
 name = 'Just Enough Items'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '19.76.1.482'
+x-prismlauncher-version-number = '19.76.1.481'
 
 [download]
-hash = 'ee7c6949127f4552e55ea05ac9f3d80e1676da51e0712912d9b7f1d7a41e9bf043fa7864232695047ade4c5b26a06e3bb3591fdc39a7720cdc3884ac62aaf0d6'
+hash = '1e8f8cc5e00c0301cd57d9a6d3ae40b27ff511f640b3b6dceeb088fd385bf18ced30d72c52a3f17f3a061b938233c10725dadb8a5d70519456a4549cfb81eea4'
 hash-format = 'sha512'
 mode = 'url'
-url = 'https://cdn.modrinth.com/data/u6dRKJwZ/versions/vlNHlgS9/jei-1.21.1-neoforge-19.76.1.482.jar'
+url = 'https://cdn.modrinth.com/data/u6dRKJwZ/versions/lDv3cHMp/jei-1.21.1-neoforge-19.76.1.481.jar'
 
 [update.modrinth]
 mod-id = 'u6dRKJwZ'
-version = 'vlNHlgS9'
+version = 'lDv3cHMp'
 
 [[x-prismlauncher-dependencies]]
 addonId = 'BOHUKqOz'

@@ -1,6 +1,6 @@
 filename = 'puzzleslib-v21.1.66-mc1.21.1+neoforge.jar'
 name = 'Puzzles Lib'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]

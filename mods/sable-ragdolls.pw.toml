@@ -1,6 +1,6 @@
 filename = 'sable_player_ragdoll-1.21.1-0.8.1.jar'
 name = 'Sable Ragdolls'
-side = 'both'
+side = ''
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
 x-prismlauncher-release-type = 'release'

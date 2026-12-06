@@ -1,6 +1,6 @@
 filename = 'architectury-13.0.12-neoforge.jar'
 name = 'Architectury'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]

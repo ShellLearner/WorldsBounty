@@ -1,0 +1,22 @@
+filename = 'cavespiderspawn-1.21.1-1.5.jar'
+name = 'Cave Spider Spawn'
+side = 'server'
+x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21.1-1.5-fabric+forge+neo'
+
+[download]
+hash = 'a5e4f88883d1091cbe4a8d8efc066639b9a509db0da144346d55480e19369e61d5ccc377ce6fe93307f9e825e9ec7dba2b826ed89f551f2b189f0e64116476ff'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/9IUlkb2K/versions/dQgJfj6t/cavespiderspawn-1.21.1-1.5.jar'
+
+[update.modrinth]
+mod-id = '9IUlkb2K'
+version = 'dQgJfj6t'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'e0M1UDsY'
+type = 'REQUIRED'

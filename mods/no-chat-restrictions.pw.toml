@@ -1,6 +1,6 @@
 filename = 'NoChatRestrictions-NeoForge-MC1.21.11-v1.1.0.jar'
 name = 'No Chat Restrictions'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [

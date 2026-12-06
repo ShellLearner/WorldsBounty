@@ -1,6 +1,6 @@
 filename = 'netherexotics-1.21.1-1.3.1.jar'
 name = 'Nether Exotics'
-side = 'both'
+side = ''
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]
