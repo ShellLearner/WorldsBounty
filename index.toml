@@ -3043,6 +3043,11 @@ hash = "90fcdc440f989e290b9e8aef97a93f85eccd0234945f4ce06dcdc6f0cff44e26"
 metafile = true
 
 [[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
+metafile = true
+
+[[files]]
 file = "mods/barehanded.pw.toml"
 hash = "d33c1593eae9b167bc7d493c78cf28d8e76e820565d6fe9785af37da15f2bba7"
 metafile = true
