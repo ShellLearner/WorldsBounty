@@ -1,6 +1,6 @@
 filename = 'StreamsReflowing-1.21.1-neoforge-2.17.5.jar'
 name = 'StreamsReflowing'
-side = ''
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]

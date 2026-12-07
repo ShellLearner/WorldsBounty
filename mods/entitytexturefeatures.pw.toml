@@ -1,6 +1,6 @@
 filename = 'entity_texture_features-7.2.7-1.21-neoforge.jar'
 name = 'Entity Texture Features'
-side = ''
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]

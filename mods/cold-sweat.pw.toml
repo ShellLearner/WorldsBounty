@@ -1,6 +1,6 @@
 filename = 'ColdSweat-2.4.5.jar'
 name = 'Cold Sweat'
-side = ''
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21.1' ]

@@ -1,6 +1,6 @@
 filename = 'Stellarity-3.1.0.jar'
 name = 'Stellarity'
-side = ''
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'forge', 'quilt', 'fabric' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]

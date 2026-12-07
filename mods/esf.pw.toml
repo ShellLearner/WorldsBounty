@@ -1,6 +1,6 @@
 filename = 'entity_sound_features-0.8.2-1.21-neoforge.jar'
 name = 'Entity Sound Features'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
 x-prismlauncher-release-type = 'release'
